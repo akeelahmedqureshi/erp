@@ -7,16 +7,14 @@ on:
 
 jobs:
   deploy:
-
     runs-on: ubuntu-latest
 
     steps:
-
-      - name: Checkout Code
+      - name: Checkout Repository
         uses: actions/checkout@v4
 
       - name: Deploy to Ubuntu Server
-        uses: appleboy/ssh-action@v1.2.0
+        uses: appleboy/ssh-action@v1.0.3
 
         with:
           host: ${{ secrets.HOST }}
@@ -27,12 +25,20 @@ jobs:
           script: |
             cd /home/frappe/frappe-bench
 
+            echo "Pulling latest code..."
             git pull origin main
 
+            echo "Running migrations..."
             bench migrate
 
+            echo "Building assets..."
             bench build
 
+            echo "Clearing cache..."
             bench clear-cache
+            bench clear-website-cache
 
+            echo "Restarting Bench..."
             bench restart
+
+            echo "Deployment Completed Successfully."

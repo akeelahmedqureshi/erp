@@ -7820,3 +7820,15 @@ Port 8069 is in use by another program. Either identify and stop that program, o
 192.168.7.110 - - [01/Jul/2026 21:30:54] "GET /website_script.js HTTP/1.0" 200 -
 192.168.7.110 - - [01/Jul/2026 21:30:57] "GET / HTTP/1.0" 200 -
 192.168.7.110 - - [01/Jul/2026 21:31:00] "GET /website_script.js HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:30] "GET / HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:41] "GET / HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:41] "GET /assets/frappe/dist/css/login.bundle.EA4A3D6T.css HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:41] "GET /assets/frappe/dist/css/website.bundle.NWBW6ANC.css HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:41] "GET /assets/erpnext/dist/css/erpnext-web.bundle.FCWYWEU4.css HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:41] "GET /assets/frappe/dist/js/frappe-web.bundle.LTI753DC.js HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:41] "GET /assets/erpnext/dist/js/erpnext-web.bundle.253I7LT4.js HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:41] "GET /assets/erpnext/images/erpnext-logo.svg HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:42] "GET /assets/frappe/css/fonts/inter/InterVariable.woff2 HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:44] "GET /website_script.js HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:44] "GET /assets/frappe/dist/js/file_uploader.bundle.AE7WUEU3.js HTTP/1.0" 200 -
+192.168.7.110 - - [02/Jul/2026 18:16:44] "GET /assets/erpnext/images/erpnext-favicon.svg HTTP/1.0" 200 -
