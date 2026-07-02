@@ -1,0 +1,754 @@
+2026-04-06 20:36:22,162 DEBUG cd frappe-bench && uv venv env --seed --python python3
+2026-04-06 20:36:23,792 LOG Getting frappe
+2026-04-06 20:36:23,792 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2026-04-06 20:36:33,839 LOG Installing frappe
+2026-04-06 20:36:33,841 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/frappe  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 20:37:16,425 DEBUG cd /home/frappe/frappe-bench/apps/frappe && yarn install --check-files
+2026-04-06 20:38:16,411 DEBUG cd frappe-bench && bench build
+2026-04-06 20:38:16,557 INFO /usr/local/bin/bench build
+2026-04-06 20:38:45,427 LOG setting up backups
+2026-04-06 20:38:45,434 LOG backups were set up
+2026-04-06 20:38:45,434 INFO Bench frappe-bench initialized
+2026-04-06 20:40:05,358 INFO /usr/local/bin/bench new-site erpnext.local
+2026-04-06 20:41:06,329 INFO /usr/local/bin/bench get-app erpnext --branch version-15
+2026-04-06 20:41:06,872 LOG Getting erpnext
+2026-04-06 20:41:06,872 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2026-04-06 20:41:16,628 LOG Installing erpnext
+2026-04-06 20:41:16,628 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/erpnext  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 20:41:23,283 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && yarn install --check-files
+2026-04-06 20:41:23,956 DEBUG bench build --app erpnext
+2026-04-06 20:41:24,087 INFO /usr/local/bin/bench build --app erpnext
+2026-04-06 20:41:27,465 INFO /usr/local/bin/bench get-app payments
+2026-04-06 20:41:27,964 LOG Getting payments
+2026-04-06 20:41:27,964 DEBUG cd ./apps && git clone https://github.com/frappe/payments.git  --depth 1 --origin upstream
+2026-04-06 20:41:29,096 LOG Installing payments
+2026-04-06 20:41:29,097 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/payments  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 20:41:31,605 DEBUG bench build --app payments
+2026-04-06 20:41:31,801 INFO /usr/local/bin/bench build --app payments
+2026-04-06 20:41:40,447 INFO /usr/local/bin/bench get-app hrms
+2026-04-06 20:41:40,941 LOG Getting hrms
+2026-04-06 20:41:40,941 DEBUG cd ./apps && git clone https://github.com/frappe/hrms.git  --depth 1 --origin upstream
+2026-04-06 20:41:45,918 LOG Installing hrms
+2026-04-06 20:41:45,918 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/hrms  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 20:41:46,438 DEBUG cd /home/frappe/frappe-bench/apps/hrms && yarn install --check-files
+2026-04-06 20:43:18,304 DEBUG bench build --app hrms
+2026-04-06 20:43:18,469 INFO /usr/local/bin/bench build --app hrms
+2026-04-06 20:44:00,966 INFO /usr/local/bin/bench --site site1.local install-app erpnext
+2026-04-06 20:44:15,388 INFO /usr/local/bin/bench --site erpnext.local install-app erpnext
+2026-04-06 20:45:49,491 INFO /usr/local/bin/bench use erpnext.local
+2026-04-06 20:45:59,074 INFO /usr/local/bin/bench start
+2026-04-06 20:45:59,447 INFO /usr/local/bin/bench watch
+2026-04-06 20:45:59,456 INFO /usr/local/bin/bench schedule
+2026-04-06 20:45:59,471 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 20:45:59,525 INFO /usr/local/bin/bench worker
+2026-04-06 20:47:10,109 INFO /usr/local/bin/bench setup production frappe
+2026-04-06 20:47:10,114 DEBUG sudo /usr/bin/python3 -m pip install ansible
+2026-04-06 20:47:10,538 WARNING sudo /usr/bin/python3 -m pip install ansible executed with exit code 1
+2026-04-06 20:47:10,539 WARNING /usr/local/bin/bench setup production frappe executed with exit code 1
+2026-04-06 20:49:33,018 INFO /usr/local/bin/bench start --port 8069
+2026-04-06 20:49:33,023 WARNING /usr/local/bin/bench start --port 8069 executed with exit code 2
+2026-04-06 20:49:48,957 INFO /usr/local/bin/bench start -p 8069
+2026-04-06 20:50:45,928 INFO /usr/local/bin/bench restart
+2026-04-06 20:52:02,577 INFO /usr/local/bin/bench start
+2026-04-06 20:52:02,937 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 20:52:02,951 INFO /usr/local/bin/bench worker
+2026-04-06 20:52:02,990 INFO /usr/local/bin/bench watch
+2026-04-06 20:52:03,082 INFO /usr/local/bin/bench schedule
+2026-04-06 20:53:08,321 INFO /usr/local/bin/bench start --port 8069
+2026-04-06 20:53:08,328 WARNING /usr/local/bin/bench start --port 8069 executed with exit code 2
+2026-04-06 20:53:16,316 INFO /usr/local/bin/bench start --help
+2026-04-06 20:54:15,901 INFO /usr/local/bin/bench start --port 8080
+2026-04-06 20:54:15,907 WARNING /usr/local/bin/bench start --port 8080 executed with exit code 2
+2026-04-06 20:57:13,122 INFO /usr/local/bin/bench --site erpnext serve --port 8001
+2026-04-06 20:57:22,871 INFO /usr/local/bin/bench --site erpnext serve --port 8069
+2026-04-06 20:59:37,144 INFO /usr/local/bin/bench use erpnext
+2026-04-06 20:59:49,957 INFO /usr/local/bin/bench new-site erpnext
+2026-04-06 21:00:02,505 INFO /usr/local/bin/bench new-site eerpnext
+2026-04-06 21:00:19,815 INFO /usr/local/bin/bench new-site eerpnext
+2026-04-06 21:00:30,732 INFO /usr/local/bin/bench --site erpnext install-app erpnext
+2026-04-06 21:00:35,789 INFO /usr/local/bin/bench --site eerpnext install-app erpnext
+2026-04-06 21:00:52,080 INFO /usr/local/bin/bench use eerpnext
+2026-04-06 21:01:04,695 INFO /usr/local/bin/bench --site eerpnext serve --port 8069
+2026-04-06 21:02:08,694 INFO /usr/local/bin/bench drop-site eerpnext
+2026-04-06 21:02:27,576 INFO /usr/local/bin/bench drop-site eerpnext --force
+2026-04-06 21:02:54,923 INFO /usr/local/bin/bench drop-site eerpnext --force
+2026-04-06 21:03:19,593 INFO /usr/local/bin/bench new-site erpnextt
+2026-04-06 21:04:06,442 INFO /usr/local/bin/bench --site erpnextt install-app erpnext
+2026-04-06 21:05:08,937 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 21:07:05,313 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 21:08:05,159 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 21:10:17,402 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 21:11:53,794 INFO /usr/local/bin/bench --site erpnext serve --port 8069
+2026-04-06 21:12:03,920 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 21:12:23,461 INFO /usr/local/bin/bench start
+2026-04-06 21:12:23,833 INFO /usr/local/bin/bench watch
+2026-04-06 21:12:23,886 INFO /usr/local/bin/bench schedule
+2026-04-06 21:12:23,959 INFO /usr/local/bin/bench worker
+2026-04-06 21:12:24,083 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:12:47,864 INFO /usr/local/bin/bench --site erpnextt serve --port 8000
+2026-04-06 21:13:04,037 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 21:14:50,944 INFO /usr/local/bin/bench --site erpnextt install-app hrms
+2026-04-06 21:15:48,512 INFO /usr/local/bin/bench update --reset
+2026-04-06 21:15:56,826 LOG pulling frappe
+2026-04-06 21:15:56,827 DEBUG cd /home/frappe/frappe-bench/apps/frappe && git fetch --depth=1 --no-tags upstream version-15
+2026-04-06 21:15:57,854 DEBUG cd /home/frappe/frappe-bench/apps/frappe && git reset --hard upstream/version-15
+2026-04-06 21:15:58,398 DEBUG cd /home/frappe/frappe-bench/apps/frappe && git reflog expire --all
+2026-04-06 21:15:58,418 DEBUG cd /home/frappe/frappe-bench/apps/frappe && git gc --prune=all
+2026-04-06 21:15:58,885 DEBUG cd /home/frappe/frappe-bench/apps/frappe && find . -name "*.pyc" -delete
+2026-04-06 21:15:59,034 LOG pulling payments
+2026-04-06 21:15:59,034 DEBUG cd /home/frappe/frappe-bench/apps/payments && git fetch --depth=1 --no-tags upstream develop
+2026-04-06 21:15:59,990 DEBUG cd /home/frappe/frappe-bench/apps/payments && git reset --hard upstream/develop
+2026-04-06 21:16:00,019 DEBUG cd /home/frappe/frappe-bench/apps/payments && git reflog expire --all
+2026-04-06 21:16:00,023 DEBUG cd /home/frappe/frappe-bench/apps/payments && git gc --prune=all
+2026-04-06 21:16:00,120 DEBUG cd /home/frappe/frappe-bench/apps/payments && find . -name "*.pyc" -delete
+2026-04-06 21:16:00,143 LOG pulling erpnext
+2026-04-06 21:16:00,145 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && git fetch --depth=1 --no-tags upstream version-15
+2026-04-06 21:16:01,105 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && git reset --hard upstream/version-15
+2026-04-06 21:16:01,821 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && git reflog expire --all
+2026-04-06 21:16:01,825 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && git gc --prune=all
+2026-04-06 21:16:02,083 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && find . -name "*.pyc" -delete
+2026-04-06 21:16:02,162 LOG pulling hrms
+2026-04-06 21:16:02,163 DEBUG cd /home/frappe/frappe-bench/apps/hrms && git fetch --depth=1 --no-tags upstream develop
+2026-04-06 21:16:03,203 DEBUG cd /home/frappe/frappe-bench/apps/hrms && git reset --hard upstream/develop
+2026-04-06 21:16:03,445 DEBUG cd /home/frappe/frappe-bench/apps/hrms && git reflog expire --all
+2026-04-06 21:16:03,449 DEBUG cd /home/frappe/frappe-bench/apps/hrms && git gc --prune=all
+2026-04-06 21:16:03,593 DEBUG cd /home/frappe/frappe-bench/apps/hrms && find . -name "*.pyc" -delete
+2026-04-06 21:16:03,760 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade pip --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 21:16:03,964 LOG Installing frappe
+2026-04-06 21:16:03,968 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/frappe  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 21:16:05,743 DEBUG cd /home/frappe/frappe-bench/apps/frappe && yarn install --check-files
+2026-04-06 21:16:07,116 LOG Installing payments
+2026-04-06 21:16:07,116 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/payments  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 21:16:08,080 LOG Installing erpnext
+2026-04-06 21:16:08,080 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/erpnext  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 21:16:08,718 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && yarn install --check-files
+2026-04-06 21:16:08,993 LOG Installing hrms
+2026-04-06 21:16:08,993 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/hrms  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 21:16:09,425 DEBUG cd /home/frappe/frappe-bench/apps/hrms && yarn install --check-files
+2026-04-06 21:16:15,680 WARNING /usr/local/bin/bench update --reset executed with exit code 1
+2026-04-06 21:16:22,139 INFO /usr/local/bin/bench --site erpnextt install-app erpnext
+2026-04-06 21:16:59,391 INFO /usr/local/bin/bench --site erpnextt remove-app erpnext
+2026-04-06 21:16:59,393 WARNING /usr/local/bin/bench --site erpnextt remove-app erpnext executed with exit code 2
+2026-04-06 21:17:15,315 INFO /usr/local/bin/bench remove-app erpnext
+2026-04-06 21:17:15,449 INFO /usr/local/bin/bench --site all list-apps --format json
+2026-04-06 21:17:16,228 WARNING /usr/local/bin/bench remove-app erpnext executed with exit code 1
+2026-04-06 21:17:51,083 INFO /usr/local/bin/bench --site erpnextt remove-app erpnext
+2026-04-06 21:17:51,086 WARNING /usr/local/bin/bench --site erpnextt remove-app erpnext executed with exit code 2
+2026-04-06 21:17:58,771 INFO /usr/local/bin/bench erpnextt remove-app erpnext
+2026-04-06 21:18:05,481 INFO /usr/local/bin/bench frappe --help
+2026-04-06 21:18:11,370 INFO /usr/local/bin/bench --help
+2026-04-06 21:18:48,334 INFO /usr/local/bin/bench remove-app erpnextt
+2026-04-06 21:18:48,338 WARNING /usr/local/bin/bench remove-app erpnextt executed with exit code 1
+2026-04-06 21:18:51,167 INFO /usr/local/bin/bench remove-app erpnext
+2026-04-06 21:18:51,301 INFO /usr/local/bin/bench --site all list-apps --format json
+2026-04-06 21:18:52,081 WARNING /usr/local/bin/bench remove-app erpnext executed with exit code 1
+2026-04-06 21:18:59,877 INFO /usr/local/bin/bench --site erpnextt install-app erpnext
+2026-04-06 21:19:11,079 INFO /usr/local/bin/bench --site erpnextt remove-app erpnext
+2026-04-06 21:19:11,081 WARNING /usr/local/bin/bench --site erpnextt remove-app erpnext executed with exit code 2
+2026-04-06 21:19:20,471 INFO /usr/local/bin/bench --site erpnextt install-app hrms
+2026-04-06 21:19:48,938 INFO /usr/local/bin/bench remove-app hrms
+2026-04-06 21:19:49,131 INFO /usr/local/bin/bench --site all list-apps --format json
+2026-04-06 21:19:50,305 INFO /usr/local/bin/bench --site erpnextt list-apps
+2026-04-06 21:19:51,573 INFO /usr/local/bin/bench --site erpnext.local list-apps
+2026-04-06 21:19:52,320 DEBUG cd /home/frappe/frappe-bench && uv pip uninstall hrms --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 21:20:00,953 INFO App moved from apps/hrms to archived/apps/hrms-2026-04-06
+2026-04-06 21:20:09,241 INFO /usr/local/bin/bench get-app hrms --branch version-15
+2026-04-06 21:20:09,744 LOG Getting hrms
+2026-04-06 21:20:09,744 DEBUG cd ./apps && git clone https://github.com/frappe/hrms.git --branch version-15 --depth 1 --origin upstream
+2026-04-06 21:20:13,182 LOG Installing hrms
+2026-04-06 21:20:13,182 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/hrms  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 21:20:14,022 DEBUG cd /home/frappe/frappe-bench/apps/hrms && yarn install --check-files
+2026-04-06 21:20:37,850 DEBUG bench build --app hrms
+2026-04-06 21:20:37,982 INFO /usr/local/bin/bench build --app hrms
+2026-04-06 21:21:12,039 INFO /usr/local/bin/bench --site erpnextt install-app hrms
+2026-04-06 21:22:12,542 INFO /usr/local/bin/bench --site erpnextt install-app hrms
+2026-04-06 21:22:18,639 INFO /usr/local/bin/bench --site erpnextt migrate
+2026-04-06 21:22:27,184 INFO /usr/local/bin/bench --site erpnextt install-app hrms --force
+2026-04-06 21:23:12,045 INFO /usr/local/bin/bench drop-site erpnextt --force
+2026-04-06 21:24:48,582 INFO /usr/local/bin/bench drop-site erpnextt --force
+2026-04-06 21:25:01,406 INFO /usr/local/bin/bench new-site erpnextt
+2026-04-06 21:25:53,562 INFO /usr/local/bin/bench --site erpnextt install-app erpnext
+2026-04-06 21:27:07,301 INFO /usr/local/bin/bench --site erpnextt install-app hrms
+2026-04-06 21:28:32,251 INFO /usr/local/bin/bench start
+2026-04-06 21:28:32,758 INFO /usr/local/bin/bench schedule
+2026-04-06 21:28:32,879 INFO /usr/local/bin/bench watch
+2026-04-06 21:28:32,892 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:28:32,934 INFO /usr/local/bin/bench worker
+2026-04-06 21:30:19,540 INFO /usr/local/bin/bench --site erpnextt install-app hrms
+2026-04-06 21:30:44,218 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 21:31:41,725 INFO /usr/local/bin/bench --site erpnextt set-maintenance-mode off
+2026-04-06 21:31:47,252 INFO /usr/local/bin/bench --site erpnextt clear-cache
+2026-04-06 21:31:51,435 INFO /usr/local/bin/bench --site erpnextt clear-website-cache
+2026-04-06 21:31:56,653 INFO /usr/local/bin/bench --site erpnextt migrate
+2026-04-06 21:32:04,389 INFO /usr/local/bin/bench restart
+2026-04-06 21:32:27,320 INFO /usr/local/bin/bench start
+2026-04-06 21:32:27,754 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:32:27,873 INFO /usr/local/bin/bench watch
+2026-04-06 21:32:27,899 INFO /usr/local/bin/bench worker
+2026-04-06 21:32:27,906 INFO /usr/local/bin/bench schedule
+2026-04-06 21:33:12,127 INFO /usr/local/bin/bench --site erpnextt install-app hrms
+2026-04-06 21:33:33,102 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 21:37:29,047 INFO /usr/local/bin/bench start
+2026-04-06 21:37:29,530 INFO /usr/local/bin/bench watch
+2026-04-06 21:37:29,583 INFO /usr/local/bin/bench schedule
+2026-04-06 21:37:29,602 INFO /usr/local/bin/bench worker
+2026-04-06 21:37:29,789 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:41:04,940 INFO /usr/local/bin/bench new-site site1.local
+2026-04-06 21:41:46,761 INFO /usr/local/bin/bench --site site1.local install-app frappe
+2026-04-06 21:41:53,965 INFO /usr/local/bin/bench get-app erpnext
+2026-04-06 21:42:01,517 INFO App moved from apps/erpnext to archived/apps/erpnext-2026-04-06
+2026-04-06 21:42:01,522 LOG Getting erpnext
+2026-04-06 21:42:01,522 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2026-04-06 21:42:11,157 LOG Installing erpnext
+2026-04-06 21:42:11,158 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/erpnext  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 21:42:11,779 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && yarn install --check-files
+2026-04-06 21:42:12,202 DEBUG bench build --app erpnext
+2026-04-06 21:42:12,332 INFO /usr/local/bin/bench build --app erpnext
+2026-04-06 21:42:21,779 INFO /usr/local/bin/bench --site site1.local install-app erpnext
+2026-04-06 21:43:56,583 INFO /usr/local/bin/bench use site1.local
+2026-04-06 21:44:52,924 INFO /usr/local/bin/bench use site1.local
+2026-04-06 21:45:14,181 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-04-06 21:45:47,793 INFO /usr/local/bin/bench start
+2026-04-06 21:45:48,168 INFO /usr/local/bin/bench schedule
+2026-04-06 21:45:48,232 INFO /usr/local/bin/bench worker
+2026-04-06 21:45:48,280 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:45:48,294 INFO /usr/local/bin/bench watch
+2026-04-06 21:47:05,174 INFO /usr/local/bin/bench use site1.local
+2026-04-06 21:47:11,451 INFO /usr/local/bin/bench --site site1.local migrate
+2026-04-06 21:47:27,639 INFO /usr/local/bin/bench start
+2026-04-06 21:47:28,001 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:47:28,018 INFO /usr/local/bin/bench worker
+2026-04-06 21:47:28,043 INFO /usr/local/bin/bench watch
+2026-04-06 21:47:28,153 INFO /usr/local/bin/bench schedule
+2026-04-06 21:48:11,971 INFO /usr/local/bin/bench --site site1.local clear-cache
+2026-04-06 21:48:16,660 INFO /usr/local/bin/bench --site site1.local clear-website-cache
+2026-04-06 21:48:23,644 INFO /usr/local/bin/bench --site site1.local list-apps
+2026-04-06 21:48:33,627 INFO /usr/local/bin/bench build
+2026-04-06 21:49:33,360 INFO /usr/local/bin/bench start
+2026-04-06 21:49:33,729 INFO /usr/local/bin/bench schedule
+2026-04-06 21:49:33,782 INFO /usr/local/bin/bench watch
+2026-04-06 21:49:33,821 INFO /usr/local/bin/bench worker
+2026-04-06 21:49:33,867 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:51:10,600 INFO /usr/local/bin/bench --site site1.local console
+2026-04-06 21:51:34,631 INFO /usr/local/bin/bench --site site1.local migrate
+2026-04-06 21:51:59,894 INFO /usr/local/bin/bench start
+2026-04-06 21:52:00,274 INFO /usr/local/bin/bench worker
+2026-04-06 21:52:00,274 INFO /usr/local/bin/bench watch
+2026-04-06 21:52:00,413 INFO /usr/local/bin/bench schedule
+2026-04-06 21:52:00,413 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:52:15,823 INFO /usr/local/bin/bench drop-site site1.local --force
+2026-04-06 21:52:42,664 INFO /usr/local/bin/bench drop-site erpnextt --force
+2026-04-06 21:55:03,540 INFO /usr/local/bin/bench drop-site erpnextt --force
+2026-04-06 21:55:10,281 INFO /usr/local/bin/bench drop-site erpnextt --force
+2026-04-06 21:55:12,999 INFO /usr/local/bin/bench drop-site erpnextt --force
+2026-04-06 21:55:20,288 INFO /usr/local/bin/bench new-site site1.local
+2026-04-06 21:55:55,017 INFO /usr/local/bin/bench drop-site erpnext --force
+2026-04-06 21:56:11,739 INFO /usr/local/bin/bench drop-site erpnext.local --force
+2026-04-06 21:56:24,329 INFO /usr/local/bin/bench drop-site sites.local --force
+2026-04-06 21:56:32,758 INFO /usr/local/bin/bench drop-site site1.local --force
+2026-04-06 21:56:51,353 INFO /usr/local/bin/bench drop-site site1.local --force
+2026-04-06 21:56:56,431 INFO /usr/local/bin/bench new-site site1.local
+2026-04-06 21:57:36,312 INFO /usr/local/bin/bench --site site1.local install-app frappe
+2026-04-06 21:57:43,784 INFO /usr/local/bin/bench --site site1.local install-app erpnext
+2026-04-06 21:58:44,033 INFO /usr/local/bin/bench use site1.local
+2026-04-06 21:58:48,735 INFO /usr/local/bin/bench start
+2026-04-06 21:58:49,117 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 21:58:49,179 INFO /usr/local/bin/bench schedule
+2026-04-06 21:58:49,293 INFO /usr/local/bin/bench worker
+2026-04-06 21:58:49,353 INFO /usr/local/bin/bench watch
+2026-04-06 22:00:46,405 INFO /usr/local/bin/bench --site site1.local migrate
+2026-04-06 22:02:18,382 INFO /usr/local/bin/bench start
+2026-04-06 22:02:18,905 INFO /usr/local/bin/bench watch
+2026-04-06 22:02:18,960 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:02:18,963 INFO /usr/local/bin/bench worker
+2026-04-06 22:02:18,971 INFO /usr/local/bin/bench schedule
+2026-04-06 22:02:24,376 INFO /usr/local/bin/bench --site site1.local migrate
+2026-04-06 22:02:48,632 INFO /usr/local/bin/bench --site site1.local console
+2026-04-06 22:03:06,258 INFO /usr/local/bin/bench start
+2026-04-06 22:03:06,656 INFO /usr/local/bin/bench watch
+2026-04-06 22:03:06,677 INFO /usr/local/bin/bench worker
+2026-04-06 22:03:06,729 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:03:06,787 INFO /usr/local/bin/bench schedule
+2026-04-06 22:04:03,089 INFO /usr/local/bin/bench drop-site site1.local --force
+2026-04-06 22:04:25,043 INFO /usr/local/bin/bench new-site site1.local
+2026-04-06 22:05:08,212 INFO /usr/local/bin/bench get-app erpnext
+2026-04-06 22:05:17,911 INFO App moved from apps/erpnext to archived/apps/erpnext-2026-04-06_1
+2026-04-06 22:05:17,915 LOG Getting erpnext
+2026-04-06 22:05:17,915 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2026-04-06 22:05:27,112 LOG Installing erpnext
+2026-04-06 22:05:27,112 DEBUG cd /home/frappe/frappe-bench && uv pip install --quiet --upgrade -e /home/frappe/frappe-bench/apps/erpnext  --python /home/frappe/frappe-bench/env/bin/python
+2026-04-06 22:05:27,863 DEBUG cd /home/frappe/frappe-bench/apps/erpnext && yarn install --check-files
+2026-04-06 22:05:28,300 DEBUG bench build --app erpnext
+2026-04-06 22:05:28,436 INFO /usr/local/bin/bench build --app erpnext
+2026-04-06 22:05:37,011 INFO /usr/local/bin/bench --site site1.local install-app erpnext
+2026-04-06 22:06:40,093 INFO /usr/local/bin/bench use site1.local
+2026-04-06 22:06:45,543 INFO /usr/local/bin/bench start
+2026-04-06 22:06:46,009 INFO /usr/local/bin/bench watch
+2026-04-06 22:06:46,018 INFO /usr/local/bin/bench schedule
+2026-04-06 22:06:46,177 INFO /usr/local/bin/bench worker
+2026-04-06 22:06:46,215 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:12:11,563 INFO /usr/local/bin/bench --site your-site-name migrate
+2026-04-06 22:12:28,255 INFO /usr/local/bin/bench start
+2026-04-06 22:12:28,709 INFO /usr/local/bin/bench watch
+2026-04-06 22:12:28,717 INFO /usr/local/bin/bench schedule
+2026-04-06 22:12:28,741 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:12:28,892 INFO /usr/local/bin/bench worker
+2026-04-06 22:12:32,521 INFO /usr/local/bin/bench --site your-site-name migrate
+2026-04-06 22:12:45,872 INFO /usr/local/bin/bench --site site1 migrate
+2026-04-06 22:12:58,285 INFO /usr/local/bin/bench --site site1.local migrate
+2026-04-06 22:13:10,956 INFO /usr/local/bin/bench start
+2026-04-06 22:15:10,406 INFO /usr/local/bin/bench start
+2026-04-06 22:15:10,763 INFO /usr/local/bin/bench watch
+2026-04-06 22:15:10,845 INFO /usr/local/bin/bench schedule
+2026-04-06 22:15:10,910 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:15:10,928 INFO /usr/local/bin/bench worker
+2026-04-06 22:16:05,478 INFO /usr/local/bin/bench use site1.local
+2026-04-06 22:16:10,590 INFO /usr/local/bin/bench --site site1.local doctor
+2026-04-06 22:16:21,885 INFO /usr/local/bin/bench start
+2026-04-06 22:16:22,277 INFO /usr/local/bin/bench schedule
+2026-04-06 22:16:22,283 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:16:22,389 INFO /usr/local/bin/bench watch
+2026-04-06 22:16:22,475 INFO /usr/local/bin/bench worker
+2026-04-06 22:16:25,834 INFO /usr/local/bin/bench --site site1.local doctor
+2026-04-06 22:16:56,242 INFO /usr/local/bin/bench --site site1.local set-maintenance-mode off
+2026-04-06 22:16:59,352 INFO /usr/local/bin/bench start
+2026-04-06 22:16:59,800 INFO /usr/local/bin/bench watch
+2026-04-06 22:16:59,943 INFO /usr/local/bin/bench schedule
+2026-04-06 22:17:00,078 INFO /usr/local/bin/bench worker
+2026-04-06 22:17:00,180 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:19:32,599 INFO /usr/local/bin/bench --site erpnextt serve --port 8069
+2026-04-06 22:20:06,190 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-04-06 22:20:54,434 INFO /usr/local/bin/bench start
+2026-04-06 22:20:54,797 INFO /usr/local/bin/bench watch
+2026-04-06 22:20:54,884 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:20:54,935 INFO /usr/local/bin/bench worker
+2026-04-06 22:20:54,955 INFO /usr/local/bin/bench schedule
+2026-04-06 22:20:57,637 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-04-06 22:22:20,516 INFO /usr/local/bin/bench start
+2026-04-06 22:22:20,891 INFO /usr/local/bin/bench watch
+2026-04-06 22:22:20,909 INFO /usr/local/bin/bench worker
+2026-04-06 22:22:20,947 INFO /usr/local/bin/bench schedule
+2026-04-06 22:22:21,018 INFO /usr/local/bin/bench serve --port 8000
+2026-04-06 22:22:31,255 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-04-07 00:00:01,277 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-07 06:00:01,572 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-07 12:00:01,814 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-07 18:00:02,161 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-08 00:00:01,843 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-08 06:00:02,108 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-08 12:00:01,371 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-08 18:00:01,627 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-09 00:00:02,247 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-09 06:00:01,489 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-09 12:00:02,303 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-09 18:00:01,905 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-10 00:00:01,811 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-10 06:00:01,436 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-10 12:00:01,669 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-10 18:00:02,029 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-11 00:00:01,659 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-11 06:00:01,935 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-11 12:00:01,176 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-11 18:00:01,372 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-12 00:00:01,666 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-12 06:00:02,029 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-12 12:00:01,290 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-12 18:00:01,504 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-13 00:00:01,796 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-13 06:00:01,985 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-13 12:00:01,270 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-13 18:00:01,717 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-14 00:00:01,356 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-14 06:00:02,029 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-14 12:00:01,287 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-14 18:00:01,691 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-15 00:00:01,381 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-15 06:00:01,279 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-15 12:00:01,739 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-15 18:00:01,545 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-16 00:00:02,105 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-16 06:00:01,726 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-16 12:00:01,981 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-16 18:00:01,524 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-17 00:00:02,134 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-17 06:00:02,063 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-17 12:00:01,357 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-17 18:00:02,052 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-18 00:00:01,810 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-18 06:00:01,413 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-18 12:00:02,257 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-18 18:00:02,139 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-19 00:00:01,838 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-19 06:00:01,695 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-19 12:00:01,754 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-19 18:00:01,528 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-20 00:00:01,308 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-20 06:00:02,044 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-20 12:00:01,904 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-20 18:00:01,713 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-21 00:00:01,825 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-21 06:00:02,031 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-21 12:00:01,441 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-21 18:00:01,877 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-22 00:00:01,551 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-22 06:00:01,434 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-22 12:00:02,210 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-22 18:00:01,151 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-23 00:00:01,736 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-23 06:00:01,352 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-23 12:00:01,827 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-23 18:00:01,343 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-24 00:00:02,003 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-24 06:00:01,332 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-24 12:00:01,556 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-24 18:00:01,806 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-25 00:00:01,491 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-25 06:00:01,254 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-25 12:00:01,530 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-25 18:00:01,761 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-26 00:00:02,149 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-26 06:00:01,442 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-26 12:00:01,738 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-26 18:00:02,084 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-27 00:00:01,417 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-27 06:00:01,687 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-27 12:00:01,961 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-27 18:00:01,327 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-28 00:00:01,818 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-28 06:00:01,584 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-28 12:00:01,578 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-28 18:00:01,345 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-29 00:00:02,136 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-29 06:00:01,553 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-29 12:00:02,128 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-29 18:00:02,173 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-30 00:00:01,346 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-30 06:00:01,821 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-30 12:00:02,098 INFO /usr/local/bin/bench --verbose --site all backup
+2026-04-30 18:00:01,518 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-01 00:00:01,961 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-01 06:00:01,216 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-01 12:00:01,491 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-01 16:23:41,483 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-01 16:25:13,138 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-01 16:30:46,654 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:31:28,106 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:39:48,515 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:40:25,145 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:41:14,621 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:43:26,810 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:49:27,536 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:51:09,193 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:51:52,306 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:53:30,557 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 16:55:26,331 INFO /usr/local/bin/bench serve --port 8069
+2026-05-01 18:00:01,302 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-02 00:00:01,888 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-02 06:00:01,539 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-02 12:00:01,998 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-02 18:00:01,468 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-03 00:00:01,968 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-03 06:00:01,434 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-03 12:00:01,912 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-03 18:00:01,366 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-04 00:00:01,910 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-04 06:00:01,703 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-04 12:00:01,164 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-04 18:00:01,791 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-04 22:34:45,952 INFO /usr/local/bin/bench serve --port 8069
+2026-05-05 00:00:01,938 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-05 06:00:01,281 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-05 12:00:01,545 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-05 16:25:19,815 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-05 16:26:48,845 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-05 16:29:27,340 INFO /usr/local/bin/bench setup redis
+2026-05-05 16:29:32,626 INFO /usr/local/bin/bench restart
+2026-05-05 16:29:54,841 INFO /usr/local/bin/bench stop
+2026-05-05 16:29:59,937 INFO /usr/local/bin/bench setup redis
+2026-05-05 16:30:04,627 INFO /usr/local/bin/bench setup socketio
+2026-05-05 16:30:08,842 INFO /usr/local/bin/bench restart
+2026-05-05 16:30:48,651 INFO /usr/local/bin/bench restart
+2026-05-05 16:32:12,504 INFO /usr/local/bin/bench start
+2026-05-05 16:32:13,063 INFO /usr/local/bin/bench schedule
+2026-05-05 16:32:13,190 INFO /usr/local/bin/bench worker
+2026-05-05 16:32:13,428 INFO /usr/local/bin/bench serve --port 8000
+2026-05-05 16:32:13,455 INFO /usr/local/bin/bench watch
+2026-05-05 16:33:30,775 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-05 16:35:44,773 INFO /usr/local/bin/bench stop
+2026-05-05 16:35:56,377 INFO /usr/local/bin/bench setup redis
+2026-05-05 16:36:00,990 INFO /usr/local/bin/bench setup socketio
+2026-05-05 16:36:05,160 INFO /usr/local/bin/bench start
+2026-05-05 16:36:05,797 INFO /usr/local/bin/bench schedule
+2026-05-05 16:36:05,888 INFO /usr/local/bin/bench serve --port 8000
+2026-05-05 16:36:05,937 INFO /usr/local/bin/bench watch
+2026-05-05 16:36:06,032 INFO /usr/local/bin/bench worker
+2026-05-05 16:36:59,123 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-05 16:37:53,561 INFO /usr/local/bin/bench start
+2026-05-05 16:37:53,979 INFO /usr/local/bin/bench schedule
+2026-05-05 16:37:53,991 INFO /usr/local/bin/bench worker
+2026-05-05 16:37:54,115 INFO /usr/local/bin/bench watch
+2026-05-05 16:37:54,226 INFO /usr/local/bin/bench serve --port 8000
+2026-05-05 16:38:12,229 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-05 16:41:22,239 INFO /usr/local/bin/bench stop
+2026-05-05 16:41:39,880 INFO /usr/local/bin/bench setup redis
+2026-05-05 16:41:44,180 INFO /usr/local/bin/bench setup socketio
+2026-05-05 16:41:50,004 INFO /usr/local/bin/bench start
+2026-05-05 16:41:50,499 INFO /usr/local/bin/bench worker
+2026-05-05 16:41:50,622 INFO /usr/local/bin/bench serve --port 8000
+2026-05-05 16:41:50,743 INFO /usr/local/bin/bench schedule
+2026-05-05 16:41:50,984 INFO /usr/local/bin/bench watch
+2026-05-05 16:44:06,071 INFO /usr/local/bin/bench start
+2026-05-05 16:44:06,545 INFO /usr/local/bin/bench watch
+2026-05-05 16:44:06,789 INFO /usr/local/bin/bench serve --port 8000
+2026-05-05 16:44:06,829 INFO /usr/local/bin/bench worker
+2026-05-05 16:44:06,978 INFO /usr/local/bin/bench schedule
+2026-05-05 16:44:20,301 INFO /usr/local/bin/bench start --port 8069
+2026-05-05 16:44:20,308 WARNING /usr/local/bin/bench start --port 8069 executed with exit code 2
+2026-05-05 16:44:38,051 INFO /usr/local/bin/bench serve --port 8069
+2026-05-05 16:45:05,549 INFO /usr/local/bin/bench start --help
+2026-05-05 16:46:02,451 INFO /usr/local/bin/bench stop
+2026-05-05 16:46:07,229 INFO /usr/local/bin/bench start --port 8069
+2026-05-05 16:46:07,235 WARNING /usr/local/bin/bench start --port 8069 executed with exit code 2
+2026-05-05 16:46:10,630 INFO /usr/local/bin/bench start
+2026-05-05 16:46:11,048 INFO /usr/local/bin/bench watch
+2026-05-05 16:46:11,071 INFO /usr/local/bin/bench serve --port 8000
+2026-05-05 16:46:11,165 INFO /usr/local/bin/bench worker
+2026-05-05 16:46:11,196 INFO /usr/local/bin/bench schedule
+2026-05-05 16:46:45,657 INFO /usr/local/bin/bench setup redis
+2026-05-05 16:46:52,627 INFO /usr/local/bin/bench setup socketio
+2026-05-05 16:47:04,751 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-05 16:47:52,765 INFO /usr/local/bin/bench stop
+2026-05-05 16:48:00,427 INFO /usr/local/bin/bench stop
+2026-05-05 16:48:22,116 INFO /usr/local/bin/bench setup redis
+2026-05-05 16:48:28,117 INFO /usr/local/bin/bench setup socketio
+2026-05-05 16:48:32,558 INFO /usr/local/bin/bench start
+2026-05-05 16:48:32,985 INFO /usr/local/bin/bench worker
+2026-05-05 16:48:33,051 INFO /usr/local/bin/bench serve --port 8000
+2026-05-05 16:48:33,065 INFO /usr/local/bin/bench watch
+2026-05-05 16:48:33,088 INFO /usr/local/bin/bench schedule
+2026-05-05 16:48:43,358 INFO /usr/local/bin/bench --site site1.local serve --port 8069
+2026-05-05 16:49:04,520 INFO /usr/local/bin/bench start
+2026-05-05 16:49:04,940 INFO /usr/local/bin/bench serve --port 8000
+2026-05-05 16:49:05,036 INFO /usr/local/bin/bench worker
+2026-05-05 16:49:05,201 INFO /usr/local/bin/bench watch
+2026-05-05 16:49:05,213 INFO /usr/local/bin/bench schedule
+2026-05-05 18:00:02,037 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-06 00:00:01,469 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-06 06:00:01,719 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-06 12:00:01,960 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-06 18:00:01,426 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-07 00:00:02,071 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-07 06:00:01,607 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-07 12:00:02,160 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-07 18:00:01,760 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-08 00:00:02,003 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-08 06:00:01,657 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-08 12:00:01,881 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-08 18:00:01,532 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-09 00:00:01,965 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-09 06:00:01,856 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-09 12:00:01,896 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-09 18:00:02,155 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-10 00:00:02,606 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-10 06:00:01,403 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-10 12:00:01,702 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-10 18:00:01,747 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-11 00:00:01,721 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-11 06:00:02,441 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-11 12:00:01,893 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-11 18:00:02,075 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-12 00:00:02,007 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-12 06:00:01,456 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-12 12:00:01,777 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-12 18:00:01,155 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-13 00:00:02,403 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-13 06:00:02,125 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-13 12:00:01,495 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-13 18:00:01,827 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-14 00:00:02,136 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-14 06:00:01,582 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-14 12:00:01,527 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-14 18:00:02,186 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-15 00:00:01,606 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-15 06:00:02,501 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-15 12:00:01,935 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-15 18:00:02,514 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-16 00:00:01,879 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-16 06:00:01,437 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-16 12:00:01,937 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-16 18:00:01,499 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-17 00:00:01,954 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-17 06:00:01,464 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-17 12:00:01,994 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-17 18:00:01,448 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-18 00:00:02,016 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-18 06:00:01,452 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-18 12:00:01,884 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-18 18:00:01,764 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-19 00:00:01,426 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-19 06:00:01,802 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-19 12:00:01,216 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-19 18:00:01,753 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-20 00:00:01,460 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-20 06:00:01,740 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-20 12:00:02,100 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-20 18:00:01,538 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-21 00:00:01,902 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-21 06:00:01,651 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-21 12:00:01,621 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-21 18:00:02,249 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-22 00:00:02,225 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-22 06:00:01,342 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-22 12:00:01,337 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-22 18:00:01,886 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-23 00:00:02,112 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-23 06:00:01,353 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-23 12:00:01,759 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-23 18:00:01,316 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-24 00:00:01,941 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-24 06:00:01,386 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-24 12:00:01,806 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-24 18:00:01,237 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-25 00:00:01,981 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-25 06:00:01,313 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-25 12:00:01,682 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-25 18:00:01,731 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-26 00:00:02,621 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-26 06:00:02,115 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-26 12:00:02,761 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-26 18:00:01,796 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-27 00:00:01,886 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-27 06:00:02,038 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-27 12:00:01,351 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-27 18:00:02,012 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-28 00:00:02,086 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-28 06:00:01,196 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-28 12:00:01,506 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-28 18:00:01,876 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-29 00:00:01,452 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-29 06:00:02,151 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-29 12:00:01,617 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-29 18:00:02,125 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-30 00:00:01,776 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-30 06:00:01,423 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-30 12:00:01,738 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-30 18:00:02,117 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-31 00:00:01,643 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-31 06:00:01,178 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-31 12:00:01,592 INFO /usr/local/bin/bench --verbose --site all backup
+2026-05-31 18:00:02,078 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-01 00:00:01,618 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-01 06:00:01,200 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-01 12:00:01,724 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-01 18:00:01,287 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-02 00:00:01,705 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-02 06:00:01,614 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-02 12:00:01,953 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-02 18:00:01,793 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-03 00:00:01,605 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-03 06:00:01,952 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-03 12:00:01,274 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-03 18:00:01,784 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-04 00:00:01,427 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-04 06:00:01,821 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-04 12:00:02,150 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-04 18:00:01,948 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-05 00:00:01,720 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-05 06:00:01,508 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-05 12:00:01,640 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-05 18:00:01,956 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-06 00:00:01,739 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-06 06:00:01,179 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-06 12:00:01,687 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-08 18:00:02,396 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-09 00:00:02,145 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-09 06:00:01,916 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-09 12:00:01,504 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-09 18:00:01,713 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-10 00:00:02,195 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-10 06:00:02,156 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-10 12:00:02,083 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-10 18:00:01,390 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-11 00:00:01,830 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-11 06:00:01,970 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-11 12:00:01,895 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-11 18:00:01,990 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-12 00:00:02,303 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-12 06:00:01,673 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-12 12:00:01,879 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-12 18:00:02,018 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-13 00:00:02,228 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-13 06:00:01,918 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-13 12:00:01,778 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-13 18:00:02,155 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-14 00:00:02,232 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-14 06:00:02,242 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-14 12:00:02,179 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-14 18:00:02,232 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-15 00:00:02,746 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-15 06:00:01,745 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-15 12:00:01,485 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-15 18:00:02,073 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-16 00:00:01,430 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-16 06:00:01,720 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-16 12:00:01,674 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-16 18:00:01,573 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-17 00:00:01,622 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-17 06:00:01,766 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-17 12:00:01,396 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-17 13:59:03,725 INFO /usr/local/bin/bench start
+2026-06-17 13:59:04,142 INFO /usr/local/bin/bench serve --port 8000
+2026-06-17 13:59:04,168 INFO /usr/local/bin/bench watch
+2026-06-17 13:59:04,178 INFO /usr/local/bin/bench schedule
+2026-06-17 13:59:04,307 INFO /usr/local/bin/bench worker
+2026-06-17 18:00:01,780 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-18 00:00:02,141 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-18 06:00:01,565 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-18 12:00:01,681 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-18 18:00:01,934 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-19 00:00:01,902 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-19 06:00:01,344 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-19 12:00:01,793 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-19 18:00:01,513 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-20 00:00:02,100 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-20 06:00:01,626 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-20 12:00:01,318 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-20 18:00:01,513 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-21 00:00:02,171 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-21 06:00:02,207 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-21 12:00:01,188 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-21 18:00:02,255 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-22 00:00:01,292 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-22 06:00:01,765 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-22 12:00:02,326 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-22 18:00:01,810 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-23 00:00:01,810 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-23 06:00:02,087 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-23 12:00:01,336 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-23 18:00:01,476 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-24 00:00:01,291 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-24 06:00:01,964 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-24 12:00:02,066 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-24 18:00:01,377 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-25 00:00:01,748 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-25 06:00:01,275 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-25 12:00:02,114 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-25 18:00:01,446 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-26 00:00:01,977 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-26 06:00:01,289 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-26 12:00:01,512 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-26 18:00:02,058 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-29 18:00:02,172 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-30 00:00:01,591 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-30 06:00:02,107 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-30 12:00:01,428 INFO /usr/local/bin/bench --verbose --site all backup
+2026-06-30 18:00:01,714 INFO /usr/local/bin/bench --verbose --site all backup
+2026-07-01 00:00:01,683 INFO /usr/local/bin/bench --verbose --site all backup
+2026-07-01 06:00:01,989 INFO /usr/local/bin/bench --verbose --site all backup
+2026-07-01 12:00:02,052 INFO /usr/local/bin/bench --verbose --site all backup
+2026-07-01 14:32:40,102 INFO /usr/local/bin/bench start
+2026-07-01 14:32:40,477 INFO /usr/local/bin/bench serve --port 8000
+2026-07-01 14:32:40,478 INFO /usr/local/bin/bench worker
+2026-07-01 14:32:40,478 INFO /usr/local/bin/bench watch
+2026-07-01 14:32:40,678 INFO /usr/local/bin/bench schedule
+2026-07-01 14:33:10,092 INFO /usr/local/bin/bench --site site1.local serve --port 8069

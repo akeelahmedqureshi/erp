@@ -1,0 +1,10 @@
+[init]
+	defaultBranch = none
+[fetch]
+	recurseSubmodules = false
+[credential]
+	interactive = never
+[gc]
+	autoDetach = false
+[include]
+	path = /home/frappe/frappe-bench/builds/vekfMsBTp/0/akeel.q/erp.tmp/.gitlab-runner.ext.conf

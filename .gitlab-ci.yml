@@ -1,0 +1,23 @@
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+
+  script:
+    - echo "Starting deployment..."
+
+    - sudo -u frappe bash -c '
+        cd /home/frappe/frappe-bench &&
+        git pull origin main &&
+        bench clear-cache &&
+        bench migrate &&
+        pkill -f "bench start" || true &&
+        pkill -f "bench serve" || true &&
+        nohup bench start >/tmp/bench.log 2>&1 &
+        nohup bench --site site1.local serve --port 8069 >/tmp/site1.log 2>&1 &
+      '
+
+    - sudo systemctl restart nginx
+
+    - echo "Deployment completed"
